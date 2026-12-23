@@ -1,5 +1,3 @@
-# Tiny World in 2 Minutes
-
 **Big Ideas. Tiny Worlds. Two Minutes.** We make wordless 3D films about how things work and how places change.
 
 [![A surfer rides a breaking wave in Sydney. The water turns into a moving triangle mesh, then back into foam. Open the full 30-second film.](https://raw.githubusercontent.com/tinyworldin2/.github/main/media/preview.webp)](https://raw.githubusercontent.com/tinyworldin2/.github/main/media/two-waves.mp4)
